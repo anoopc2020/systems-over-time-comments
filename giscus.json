@@ -1,0 +1,11 @@
+{
+  "origins": [
+    "https://anoopchandran.dev",
+    "https://www.anoopchandran.dev"
+  ],
+  "originsRegex": [
+    "http://localhost:[0-9]+",
+    "https://s3468jfg-3000\.usw3\.devtunnels\.ms"
+  ],
+  "defaultCommentOrder": "oldest"
+}
